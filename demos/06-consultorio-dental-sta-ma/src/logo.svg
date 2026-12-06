@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="420" viewBox="0 0 1516 420">
+  <!-- Logo INVENTADO #6 — Consultorio dental Sta Ma (ver DEMO.md).
+       Diente blanco con contorno teal dividido (#14B8A6 izq. / #0F766E der.)
+       y sonrisa teal + "Sta Ma" / "CONSULTORIO DENTAL". -->
+  <g>
+    <!-- Diente: dos lóbulos + cuerpo + raíces, relleno blanco -->
+    <g fill="#ffffff" stroke-width="10" stroke-linejoin="round">
+      <path d="M 120 60 C 90 25 45 45 48 105 C 50 145 60 165 62 190 L 62 330 C 62 365 78 380 95 380 C 112 380 118 362 120 330 L 120 300 L 300 300 L 300 330 C 300 362 308 380 325 380 C 342 380 358 365 358 330 L 358 190 C 360 165 370 145 372 105 C 375 45 330 25 300 60 C 275 88 240 90 210 68 C 180 90 145 88 120 60 Z"
+        stroke="#14B8A6"/>
+      <!-- Mitad derecha del contorno en teal oscuro (trazo superpuesto) -->
+      <path d="M 210 68 C 240 90 275 88 300 60 C 330 25 375 45 372 105 C 370 145 360 165 358 190 L 358 330 C 358 365 342 380 325 380 C 308 380 300 362 300 330 L 300 300 L 210 300"
+        fill="none" stroke="#0F766E" stroke-width="10"/>
+    </g>
+    <!-- Sonrisa -->
+    <path d="M 155 235 Q 210 275 265 235" fill="none" stroke="#0F766E" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <!-- Texto -->
+  <text x="450" y="215" font-family="Noto Sans, Arial, sans-serif" font-size="150" font-weight="700">
+    <tspan fill="#14B8A6">Sta </tspan><tspan fill="#0F766E">Ma</tspan>
+  </text>
+  <text x="454" y="325" font-family="Noto Sans, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="10" fill="#374151">CONSULTORIO DENTAL</text>
+</svg>

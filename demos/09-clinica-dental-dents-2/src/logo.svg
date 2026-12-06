@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="420" viewBox="0 0 1516 420">
+  <defs>
+    <linearGradient id="emerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#065F46"/>
+    </linearGradient>
+  </defs>
+  <!-- Escudo cuadrado redondeado verde esmeralda + diente blanco -->
+  <g transform="translate(25,25)">
+    <rect width="370" height="370" rx="81" fill="url(#emerald)"/>
+    <path fill="#ffffff" transform="translate(63,63) scale(2.44)" d="M50 18 C38 6 18 8 16 26 C14 40 22 48 24 62 C26 76 22 88 26 94 C30 98 36 92 37 78 C38 66 42 60 50 60 C58 60 62 66 63 78 C64 92 70 98 74 94 C78 88 74 76 76 62 C78 48 86 40 84 26 C82 8 62 6 50 18 Z"/>
+  </g>
+  <!-- Texto: "Dent's" verde oscuro + " 2" esmeralda -->
+  <text x="450" y="205" font-family="Noto Sans, Arial, sans-serif" font-size="150" font-weight="700"><tspan fill="#064E3B">Dent's</tspan><tspan fill="#059669"> 2</tspan></text>
+  <text x="454" y="325" font-family="Noto Sans, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="10" fill="#374151">CLÍNICA DENTAL</text>
+</svg>

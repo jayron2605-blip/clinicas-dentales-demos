@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Central de Sonrisas</title>
+    <meta name="description" content="Clínica dental en Plaza Ermita Iztapalapa, Col. Xalpa, CDMX: odontología general, limpieza, diagnóstico digital, estética y rehabilitación. Atención personalizada en Ermita Iztapalapa 3417." />
+
+    <!-- Social Media (WhatsApp, FB, etc.) -->
+    <!-- URL DEFINITIVA PENDIENTE: sustituir {{URL_DEMO}} por el dominio final
+         cuando se suba al hosting (se apunta después). NO poner aquí
+         la URL del Space ni inventar un dominio. Sin URL real, WhatsApp no
+         puede resolver og:image; con el dominio puesto, la vista previa sale
+         con título, descripción y logo. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{URL_DEMO}}/" />
+    <meta property="og:title" content="Central de Sonrisas" />
+    <meta property="og:description" content="Clínica dental en Plaza Ermita Iztapalapa, Col. Xalpa, CDMX: odontología general, limpieza, diagnóstico digital, estética y rehabilitación. Atención personalizada en Ermita Iztapalapa 3417." />
+    <meta property="og:image" content="{{URL_DEMO}}/og-image.jpg" />
+    <meta property="og:image:secure_url" content="{{URL_DEMO}}/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:locale" content="es_MX" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Central de Sonrisas" />
+    <meta name="twitter:description" content="Clínica dental en Plaza Ermita Iztapalapa, Col. Xalpa, CDMX: odontología general, limpieza, diagnóstico digital, estética y rehabilitación. Atención personalizada en Ermita Iztapalapa 3417." />
+    <meta name="twitter:image" content="{{URL_DEMO}}/og-image.jpg" />
+    
+    <link rel="canonical" href="{{URL_DEMO}}/" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Central de Sonrisas",
+      "image": "{{URL_DEMO}}/og-image.jpg",
+      "url": "{{URL_DEMO}}/",
+      "telephone": "+525516419475",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ermita Iztapalapa 3417, Col. Xalpa, Iztapalapa, CDMX 09640",
+        "addressLocality": "Iztapalapa",
+        "addressRegion": "CDMX",
+        "postalCode": "09640",
+        "addressCountry": "MX"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.3478481,
+        "longitude": -99.0185472
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "11:00",
+          "closes": "20:00"
+        }
+      ],
+      "sameAs": [
+        "https://wa.me/525516419475"
+      ]
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preload" href="/hero-mobile.webp" as="image" media="(max-width: 768px)" fetchpriority="high" />
+    <link rel="preload" href="/hero-desktop.webp" as="image" media="(min-width: 769px)" fetchpriority="high" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="420" viewBox="0 0 1516 420">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2580eb"/><stop offset="1" stop-color="#1e4a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="1504" height="408" rx="86" fill="#ffffff"/>
+  <rect x="46" y="40" width="340" height="340" rx="64" fill="url(#g)"/>
+  <g transform="translate(46,40) scale(0.944)">
+    <path d="M 60 105 C 60 60 95 30 155 28 C 205 26 235 30 265 28 C 325 30 360 60 360 105 C 360 165 340 215 315 275 C 300 315 285 340 262 340 C 245 340 238 310 232 275 C 228 250 222 232 210 232 C 198 232 192 250 188 275 C 182 310 175 340 158 340 C 135 340 120 315 105 275 C 80 215 60 165 60 105 Z" fill="#ffffff"/>
+    <path d="M 140 190 A 70 70 0 0 0 280 190" fill="none" stroke="#93d3fd" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <text x="430" y="212" font-family="Arial, Helvetica, sans-serif" font-size="108" font-weight="bold" fill="#0f2847">Dental Insurgentes</text>
+  <text x="432" y="302" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" letter-spacing="6" fill="#1d6ad8">CONSULTORIO MÉDICO • IZTAPALAPA</text>
+</svg>

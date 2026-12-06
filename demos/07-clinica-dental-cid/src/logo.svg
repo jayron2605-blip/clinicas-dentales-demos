@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440">
+  <!-- Logo REAL de Clinica Dental CID, recreado de su web oficial
+       clinicadentalcid.com.mx (visto 2026-12-02): D rosa formada por un
+       cepillo de dientes (cerdas arriba), "DENTAL CID" azul marino,
+       "Servicio Dental 24 hrs." rosa. Adaptado a formato horizontal. -->
+  <g fill="none" stroke="#EC1877" stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 100 380 L 100 60 L 215 60 A 145 160 0 0 1 215 380 Z" />
+  </g>
+  <g stroke="#EC1877" stroke-width="12" stroke-linecap="round">
+    <line x1="122" y1="155" x2="183" y2="155" />
+    <line x1="122" y1="180" x2="177" y2="180" />
+    <line x1="122" y1="205" x2="171" y2="205" />
+    <line x1="122" y1="230" x2="165" y2="230" />
+  </g>
+  <text x="400" y="225" font-family="DejaVu Sans, Arial, sans-serif" font-size="148" font-weight="bold" letter-spacing="4" fill="#1B2A4A">DENTAL CID</text>
+  <text x="405" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="62" font-style="italic" fill="#EC1877">Servicio Dental 24 hrs.</text>
+</svg>

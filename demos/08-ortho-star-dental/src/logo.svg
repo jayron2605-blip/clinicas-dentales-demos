@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="420" viewBox="0 0 1516 420">
+  <polygon points="200.0,28.0 244.7,148.5 373.1,153.8 272.3,233.5 307.0,357.2 200.0,286.0 93.0,357.2 127.7,233.5 26.9,153.8 155.3,148.5" fill="#F59E0B"/>
+  <path d="M155,150 C155,120 175,105 195,118 C205,125 210,135 210,150 L210,175 C210,205 200,235 190,258 C185,270 175,268 172,255 L168,215 C166,200 160,195 155,205 L150,248 C148,262 138,264 133,252 C124,228 118,200 118,172 L118,150 C118,132 135,118 155,150 Z" fill="#1E3A8A"/>
+  <text x="440" y="205" font-family="Arial, Helvetica, sans-serif" font-size="138" font-weight="bold" fill="#1E3A8A">ORTHO STAR</text>
+  <text x="440" y="330" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="bold" letter-spacing="38" fill="#F59E0B">DENTAL</text>
+</svg>

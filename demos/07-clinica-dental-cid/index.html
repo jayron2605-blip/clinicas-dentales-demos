@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Dental CID — Urgencias 24 hrs</title>
+    <meta name="description" content="Clínica dental en Coyoacán, CDMX: urgencias dentales 24 hrs, odontología general, limpieza, diagnóstico digital, estética y rehabilitación. Atención personalizada en Av. Santa Ana 280, int. 2, Col. Ex Ejidos de San Francisco Culhuacan." />
+
+    <!-- Social Media (WhatsApp, FB, etc.) -->
+    <!-- {{URL_DEMO}} = dominio final SIN / final. Se apunta DESPUÉS, cuando
+         la demo se suba al hosting (og:url, canonical, og:image, twitter:image,
+         JSON-LD url/image). No inventar dominio ni usar la URL del Space.
+         og-image.jpg (1200x630) se genera por clínica a partir de su logo
+         (ver README: public/og-image.jpg). Sin dominio real, WhatsApp no
+         resuelve og:image. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{URL_DEMO}}/" />
+    <meta property="og:title" content="Clínica Dental CID — Urgencias 24 hrs" />
+    <meta property="og:description" content="Clínica dental en Coyoacán, CDMX: urgencias dentales 24 hrs, odontología general, limpieza, diagnóstico digital, estética y rehabilitación. Atención personalizada en Av. Santa Ana 280, int. 2, Col. Ex Ejidos de San Francisco Culhuacan." />
+    <meta property="og:image" content="{{URL_DEMO}}/og-image.jpg" />
+    <meta property="og:image:secure_url" content="{{URL_DEMO}}/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Clínica Dental CID — Urgencias 24 hrs" />
+    <meta name="twitter:description" content="Clínica dental en Coyoacán, CDMX: urgencias dentales 24 hrs, odontología general, limpieza, diagnóstico digital, estética y rehabilitación. Atención personalizada en Av. Santa Ana 280, int. 2, Col. Ex Ejidos de San Francisco Culhuacan." />
+    <meta name="twitter:image" content="{{URL_DEMO}}/og-image.jpg" />
+    
+    <link rel="canonical" href="{{URL_DEMO}}/" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Clínica Dental CID",
+      "image": "{{URL_DEMO}}/og-image.jpg",
+      "url": "{{URL_DEMO}}/",
+      "telephone": "+525538384975",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Santa Ana 280, int. 2, Col. Ex Ejidos de San Francisco Culhuacan, Coyoacán, CDMX 04420",
+        "addressLocality": "Coyoacán",
+        "addressRegion": "CDMX",
+        "postalCode": "04420",
+        "addressCountry": "MX"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.3295987,
+        "longitude": -99.1257
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "sameAs": [
+        "https://wa.me/525538384975",
+        "https://www.instagram.com/clinicadental.cid"
+      ]
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preload" href="/hero-mobile.webp" as="image" media="(max-width: 768px)" fetchpriority="high" />
+    <link rel="preload" href="/hero-desktop.webp" as="image" media="(min-width: 769px)" fetchpriority="high" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

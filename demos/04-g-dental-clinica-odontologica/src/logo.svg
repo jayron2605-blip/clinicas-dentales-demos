@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1516 420">
+  <!-- Logo REAL de G dental Clinica Odontologica, recreado de la Foto 3 de
+       su ficha de Google Maps (mayo 2018; revisión visual en vivo 2026-12-02).
+       Diente gris con contorno azul (izquierda) / verde (derecha), alambre de
+       ortodoncia azul con bracket, "G. Dental" azul/verde/azul. -->
+  <defs>
+    <clipPath id="clipL"><rect x="0" y="0" width="185" height="370"/></clipPath>
+    <clipPath id="clipR"><rect x="185" y="0" width="185" height="370"/></clipPath>
+    <path id="tooth" d="M 55 45
+      C 55 12 105 2 145 14
+      C 160 19 172 28 178 40
+      C 184 28 196 19 211 14
+      C 251 2 301 12 301 45
+      C 311 85 306 145 291 205
+      C 281 250 266 295 251 335
+      C 241 360 231 372 216 372
+      C 201 372 196 352 196 322
+      C 196 302 196 292 191 277
+      C 186 262 170 262 165 277
+      C 160 292 160 302 160 322
+      C 160 352 155 372 140 372
+      C 125 372 115 360 105 335
+      C 90 295 75 250 65 205
+      C 50 145 45 85 55 45 Z"/>
+  </defs>
+  <g transform="translate(40,25)">
+    <use href="#tooth" fill="#d1d5db"/>
+    <use href="#tooth" fill="none" stroke="#2563eb" stroke-width="10" clip-path="url(#clipL)"/>
+    <use href="#tooth" fill="none" stroke="#16a34a" stroke-width="10" clip-path="url(#clipR)"/>
+    <line x1="81" y1="104" x2="289" y2="266" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+    <rect x="161" y="161" width="48" height="48" fill="#ffffff" stroke="#2563eb" stroke-width="6"/>
+    <line x1="156" y1="162" x2="214" y2="208" stroke="#2563eb" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <text x="450" y="215" font-family="Noto Sans, Arial, sans-serif" font-size="150" font-weight="700"><tspan fill="#2563eb">G.</tspan><tspan fill="#16a34a">D</tspan><tspan fill="#2563eb">ental</tspan></text>
+  <text x="454" y="300" font-family="Noto Sans, Arial, sans-serif" font-size="52" font-weight="700" fill="#374151" letter-spacing="10">CLÍNICA ODONTOLÓGICA</text>
+</svg>

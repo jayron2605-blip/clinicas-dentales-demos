@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1516 420">
+  <!-- Logo REAL de Smile Factory Iztapalapa (demo #5), recreado del logo
+       real en Google Maps: diente con brackets + "SMILE FACTORY" +
+       "CREANDO SONRISAS". Paleta naranja coral + pizarra (colores exactos
+       no verificables por texto; ver make_logo_real.py). -->
+  <defs>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#EA580C"/>
+    </linearGradient>
+    <path id="tooth" d="M 55 45 C 55 12 105 2 145 14 C 160 19 172 28 178 40 C 184 28 196 19 211 14 C 251 2 301 12 301 45 C 311 85 306 145 291 205 C 281 250 266 295 251 335 C 241 360 231 372 216 372 C 201 372 196 352 196 322 C 196 302 196 292 191 277 C 186 262 170 262 165 277 C 160 292 160 302 160 322 C 160 352 155 372 140 372 C 125 372 115 360 105 335 C 90 295 75 250 65 205 C 50 145 45 85 55 45 Z"/>
+  </defs>
+  <rect x="6" y="6" width="1504" height="408" rx="56" fill="#ffffff" stroke="#ffedd5" stroke-width="3"/>
+  <g transform="translate(52,60)">
+    <rect x="0" y="0" width="300" height="300" rx="66" fill="url(#orangeGrad)"/>
+    <g transform="translate(43,30) scale(0.59)">
+      <use href="#tooth" fill="#ffffff"/>
+      <line x1="72" y1="149" x2="284" y2="149" stroke="#94A3B8" stroke-width="8"/>
+      <rect x="91" y="130" width="38" height="38" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4"/><circle cx="110" cy="149" r="8" fill="#EA580C"/><rect x="159" y="130" width="38" height="38" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4"/><circle cx="178" cy="149" r="8" fill="#EA580C"/><rect x="227" y="130" width="38" height="38" rx="6" fill="#E2E8F0" stroke="#94A3B8" stroke-width="4"/><circle cx="246" cy="149" r="8" fill="#EA580C"/>
+    </g>
+  </g>
+  <text x="420" y="200" font-family="Noto Sans, Arial, sans-serif" font-size="128" font-weight="700"><tspan fill="#EA580C">SMILE </tspan><tspan fill="#1E293B">FACTORY</tspan></text>
+  <text x="424" y="300" font-family="Noto Sans, Arial, sans-serif" font-size="44" font-weight="700" fill="#64748b" letter-spacing="7">CREANDO SONRISAS</text>
+</svg>

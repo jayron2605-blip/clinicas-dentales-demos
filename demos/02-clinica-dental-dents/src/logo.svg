@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="420" viewBox="0 0 1516 420">
+  <!-- Logo REAL Clinica Dental Dent's, recreado de la fachada (foto principal
+       de Google Maps, revision visual en vivo 2026-12-02 22:10 CST).
+       Ovalo blanco con borde azul, diente azul a la izquierda,
+       "Dent" azul #1e40af + "'s" rojo #dc2626, "CLINICA DENTAL" azul debajo.
+       Mismo lockup que src/logo.png (1516x420). Sin verde. -->
+  <ellipse cx="758" cy="210" rx="748" ry="200" fill="#ffffff" stroke="#1e40af" stroke-width="10"/>
+  <g fill="#1e40af" transform="translate(150,105)">
+    <ellipse cx="69.3" cy="60.9" rx="39.9" ry="44.1"/>
+    <ellipse cx="140.7" cy="60.9" rx="39.9" ry="44.1"/>
+    <rect x="31.5" y="54.6" width="147" height="100.8" rx="29.4"/>
+    <rect x="46.2" y="121.8" width="46.2" height="79.8" rx="21" transform="rotate(12 69.3 126)"/>
+    <rect x="117.6" y="121.8" width="46.2" height="79.8" rx="21" transform="rotate(-12 140.7 126)"/>
+    <ellipse cx="69.3" cy="46.2" rx="12.6" ry="12.6" fill="#ffffff" fill-opacity="0.86" transform="rotate(-25 69.3 46.2)"/>
+  </g>
+  <text x="628.2" y="213" font-family="Noto Sans, Arial, sans-serif" font-size="175" font-weight="700" fill="#1e40af">Dent</text>
+  <text x="1052" y="213" font-family="Noto Sans, Arial, sans-serif" font-size="175" font-weight="700" fill="#dc2626">&#8217;s</text>
+  <text x="628.2" y="336" font-family="Noto Sans, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="9.8" fill="#1e40af">CLINICA DENTAL</text>
+</svg>
