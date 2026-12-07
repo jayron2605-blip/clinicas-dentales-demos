@@ -7,9 +7,9 @@ Cada demo es una copia de la misma plantilla (basada en la página de Clínica D
 ## Contenido
 
 - `plantilla-generica/` — plantilla limpia, sin datos de ninguna clínica. Es la base para crear nuevas demos.
-- `demos/01-.../` a `demos/14-.../` — las 14 demos terminadas. Cada carpeta trae el código fuente (`src/`, `public/`, `package.json`, `vite.config.ts`, `index.html`) **y** su carpeta `dist/` ya compilada, que es lo que se sube al hosting.
+- `demos/01-.../` a `demos/21-.../` — las 19 demos terminadas. Cada carpeta trae el código fuente (`src/`, `public/`, `package.json`, `vite.config.ts`, `index.html`) **y** su carpeta `dist/` ya compilada, que es lo que se sube al hosting.
 
-## Las 14 demos
+## Las 19 demos
 
 | # | Clínica | Teléfono | Carpeta |
 |---|---------|----------|---------|
@@ -27,6 +27,11 @@ Cada demo es una copia de la misma plantilla (basada en la página de Clínica D
 | 12 | Clínica Dental "Santa Teresa" | 55 7159 3805 | `demos/12-clinica-dental-santa-teresa/` |
 | 13 | Consultorio dental deicio dens | 55 5642 4262 | `demos/13-consultorio-dental-deicio-dens/` |
 | 14 | Dentista. Central de Sonrisas. Plaza Ermita | 55 1641 9475 | `demos/14-central-de-sonrisas-plaza-ermita/` |
+| 15 | CLÍNICA DENTAL SONRISA DE ÁNGEL SPA | 55 1794 8273 | `demos/15-clinica-dental-sonrisa-de-angel-spa/` |
+| 17 | Clínica Dentale | 55 4132 0335 | `demos/17-clinica-dentale/` |
+| 19 | Ciudad Dental | 55 5423 2434 | `demos/19-ciudad-dental/` |
+| 20 | Consultorio Dental Vidaldent | 55 3521 1408 | `demos/20-consultorio-dental-vidaldent/` |
+| 21 | Clínica Dental kököa | 55 3483 2172 | `demos/21-clinica-dental-kokoa/` |
 
 \* En la #05 el teléfono para **llamadas** es 55 3467 6722, pero el **WhatsApp** real de la clínica es 55 8643 8900.
 

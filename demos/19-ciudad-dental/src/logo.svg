@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1516 420" width="1516" height="420" role="img" aria-label="Ciudad Dental">
+  <rect x="40" y="60" width="300" height="300" rx="72" fill="#0284C7"/>
+  <rect x="61" y="342" width="45" height="30" fill="#FFFFFF" opacity="0.92"/><rect x="130" y="327" width="45" height="45" fill="#FFFFFF" opacity="0.92"/><rect x="199" y="345" width="45" height="27" fill="#FFFFFF" opacity="0.92"/><rect x="268" y="333" width="45" height="39" fill="#FFFFFF" opacity="0.92"/>
+  <g fill="#FFFFFF" transform="translate(90,110)"><ellipse cx="65" cy="55" rx="38" ry="42"/><ellipse cx="135" cy="55" rx="38" ry="42"/><rect x="35" y="85" width="130" height="75" rx="18"/><rect x="42" y="140" width="36" height="70" rx="14" transform="rotate(10 60 150)"/><rect x="122" y="140" width="36" height="70" rx="14" transform="rotate(-10 140 150)"/></g>
+  
+  <text x="400" y="205" font-family="Noto Sans, Arial, sans-serif" font-size="132" font-weight="700" fill="#0C2D4D">Ciudad Dental</text>
+  <text x="400" y="330" font-family="Noto Sans, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="8" fill="#374151">COLINA DEL SUR • ÁLVARO OBREGÓN</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1516 420" width="1516" height="420" role="img" aria-label="Sonrisa de Ángel SPA">
+  <rect x="40" y="60" width="300" height="300" rx="72" fill="#E11D48"/>
+  
+  <g fill="#FFFFFF" transform="translate(90,110)"><ellipse cx="65" cy="55" rx="38" ry="42"/><ellipse cx="135" cy="55" rx="38" ry="42"/><rect x="35" y="85" width="130" height="75" rx="18"/><rect x="42" y="140" width="36" height="70" rx="14" transform="rotate(10 60 150)"/><rect x="122" y="140" width="36" height="70" rx="14" transform="rotate(-10 140 150)"/></g>
+  <path d="M 130 95 A 60 60 0 0 1 250 95" stroke="#F59E0B" stroke-width="10" fill="none"/>
+  <text x="400" y="205" font-family="Noto Sans, Arial, sans-serif" font-size="100" font-weight="700" fill="#1E293B">Sonrisa de Ángel SPA</text>
+  <text x="400" y="330" font-family="Noto Sans, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="8" fill="#374151">CLÍNICA DENTAL • SPA</text>
+</svg>
