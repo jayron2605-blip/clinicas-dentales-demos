@@ -7,9 +7,9 @@ Cada demo es una copia de la misma plantilla (basada en la página de Clínica D
 ## Contenido
 
 - `plantilla-generica/` — plantilla limpia, sin datos de ninguna clínica. Es la base para crear nuevas demos.
-- `demos/01-.../` a `demos/21-.../` — las 19 demos terminadas. Cada carpeta trae el código fuente (`src/`, `public/`, `package.json`, `vite.config.ts`, `index.html`) **y** su carpeta `dist/` ya compilada, que es lo que se sube al hosting.
+- `demos/01-.../` a `demos/27-.../` — las 23 demos terminadas. Cada carpeta trae el código fuente (`src/`, `public/`, `package.json`, `vite.config.ts`, `index.html`) **y** su carpeta `dist/` ya compilada, que es lo que se sube al hosting.
 
-## Las 19 demos
+## Las 23 demos
 
 | # | Clínica | Teléfono | Carpeta |
 |---|---------|----------|---------|
@@ -32,6 +32,12 @@ Cada demo es una copia de la misma plantilla (basada en la página de Clínica D
 | 19 | Ciudad Dental | 55 5423 2434 | `demos/19-ciudad-dental/` |
 | 20 | Consultorio Dental Vidaldent | 55 3521 1408 | `demos/20-consultorio-dental-vidaldent/` |
 | 21 | Clínica Dental kököa | 55 3483 2172 | `demos/21-clinica-dental-kokoa/` |
+| 23 | CLINICA INTEGRAL DENTAL | 55 1556 0956 | `demos/23-clinica-integral-dental/` |
+| 25 | "El Consul" Dentista Volcanes Tlalpan Ortodoncia | 55 3522 8515 | `demos/25-el-consul-dentista-volcanes-tlalpan-ortodoncia/` |
+| 26 | Dentista 24 hrs (Urgencias) | 55 2509 5601 | `demos/26-dentista-24-hrs-urgencias/` |
+| 27 | Clinident | 55 3193 4677 | `demos/27-clinident/` |
+
+No hay demos #16, #18, #22 ni #24: #16 Dental Perfect, #22 Club Dental Xaal y #24 RehabilitArte ya tienen web propia; #18 Clínica 32 no se pudo verificar.
 
 \* En la #05 el teléfono para **llamadas** es 55 3467 6722, pero el **WhatsApp** real de la clínica es 55 8643 8900.
 

@@ -1,0 +1,55 @@
+# .htaccess de la plantilla (Apache)
+# 1) Reglas originales de la página original (quitar .html de la URL) — intactas.
+# 2) Compresión y caché (optimización Essenza #5) — todo dentro de
+#    <IfModule> para que el sitio no se rompa si el hosting no tiene
+#    esos módulos activados.
+
+RewriteEngine On
+
+# 1. Quitar la extensión .html de la URL (Redirección externa)
+# Si alguien entra a pagina.html, lo manda a /pagina
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^.]+)\.html\ HTTP
+RewriteRule ^([^.]+)\.html$ $1 [R=301,L]
+
+# 2. Servir el archivo .html internamente (Mapeo interno)
+# Si alguien pide /pagina, el servidor busca pagina.html y lo entrega
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# 3. Compresión: HTML, CSS, JS y SVG viajan comprimidos
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml application/xml text/xml
+</IfModule>
+
+# 4. Caché: 30 días imágenes y videos, 7 días CSS/JS, HTML sin caché
+#    (el HTML es un solo archivo con todo inline: si cambia, debe verse
+#    al instante; las imágenes y videos llevan nombre fijo, así que se
+#    pueden cachear sin miedo).
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/avif "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType video/webm "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType text/javascript "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(webp|jpg|jpeg|png|svg|avif|mp4|webm)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+</IfModule>

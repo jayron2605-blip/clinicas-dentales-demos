@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1516 420">
+  <circle cx="190" cy="210" r="150" fill="#374151"/>
+  <g transform="translate(90, 75)">
+    <g fill="#FFFFFF">
+      <ellipse cx="145" cy="205" rx="50" ry="65"/>
+      <ellipse cx="195" cy="205" rx="50" ry="65"/>
+      <rect x="100" y="205" width="140" height="150" rx="40"/>
+      <path d="M100 260 L180 355 L210 355 L140 240 Z"/>
+      <path d="M240 260 L160 355 L130 355 L200 240 Z"/>
+    </g>
+    <path d="M135 280 Q170 300 205 280" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round"/>
+  </g>
+  <rect x="283" y="252" width="24" height="96" rx="6" fill="#DC2626"/>
+  <rect x="247" y="288" width="96" height="24" rx="6" fill="#DC2626"/>
+  <text x="400" y="205" font-family="DejaVu Sans" font-size="330" font-weight="bold" fill="#1E293B">Dentista 24 hrs</text>
+  <text x="400" y="330" font-family="DejaVu Sans" font-size="44" letter-spacing="8" fill="#64748B">URGENCIAS • COYOACÁN</text>
+</svg>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinident</title>
+    <meta name="description" content="Clínica dental en Tlalpan Centro, Tlalpan, CDMX: odontología general, limpieza, estética y rehabilitación. Atención personalizada en Av. San Fernando 192-int. 4." />
+
+    <!-- Social Media (WhatsApp, FB, etc.) -->
+    <!-- URL DEFINITIVA PENDIENTE: sustituir {{URL_DEMO}} por el dominio final
+         cuando se suba al hosting (se apunta después). NO poner aquí
+         la URL del Space ni inventar un dominio. Sin URL real, WhatsApp no
+         puede resolver og:image; con el dominio puesto, la vista previa sale
+         con título, descripción y logo. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{URL_DEMO}}/" />
+    <meta property="og:title" content="Clinident" />
+    <meta property="og:description" content="Clínica dental en Tlalpan Centro, Tlalpan, CDMX: odontología general, limpieza, estética y rehabilitación. Atención personalizada en Av. San Fernando 192-int. 4." />
+    <meta property="og:image" content="{{URL_DEMO}}/og-image.jpg" />
+    <meta property="og:image:secure_url" content="{{URL_DEMO}}/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:locale" content="es_MX" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Clinident" />
+    <meta name="twitter:description" content="Clínica dental en Tlalpan Centro, Tlalpan, CDMX: odontología general, limpieza, estética y rehabilitación. Atención personalizada en Av. San Fernando 192-int. 4." />
+    <meta name="twitter:image" content="{{URL_DEMO}}/og-image.jpg" />
+    
+    <link rel="canonical" href="{{URL_DEMO}}/" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Clinident",
+      "image": "{{URL_DEMO}}/og-image.jpg",
+      "url": "{{URL_DEMO}}/",
+      "telephone": "+525531934677",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. San Fernando 192-int. 4, Col. Tlalpan Centro I, Tlalpan",
+        "addressLocality": "Tlalpan",
+        "addressRegion": "CDMX",
+        "postalCode": "14000",
+        "addressCountry": "MX"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 19.294657,
+        "longitude": -99.174498
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "19:00"
+        }
+      ],
+      "sameAs": [
+        "https://wa.me/525531934677"
+      ]
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preload" href="/hero-mobile.webp" as="image" media="(max-width: 768px)" fetchpriority="high" />
+    <link rel="preload" href="/hero-desktop.webp" as="image" media="(min-width: 769px)" fetchpriority="high" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
